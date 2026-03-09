@@ -1,0 +1,168 @@
+/* MAIN APP */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.5s ease;
+}
+
+.app.light {
+  background: linear-gradient(135deg, #f97316, #06b6d4);
+}
+
+.app.dark {
+  background: linear-gradient(135deg, #dc2626, #1e3a8a);
+}
+
+/* CONTAINER */
+
+.container {
+  width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* NAVBAR CARD */
+
+.navbar {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 2rem;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.navbar-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+/* STATUS BADGE */
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.status-logged-in {
+  background: rgba(6,182,212,0.2);
+  border: 1px solid #06b6d4;
+  color: #67e8f9;
+}
+
+.status-logged-out {
+  background: rgba(249,115,22,0.2);
+  border: 1px solid #f97316;
+  color: #fdba74;
+}
+
+/* THEME CARD */
+
+.theme-container {
+  margin-top: 1.5rem;
+}
+
+.theme-text {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+/* THEME BUTTON */
+
+.theme-button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.app.light .theme-button {
+  background: linear-gradient(90deg, #f97316, #06b6d4);
+}
+
+.app.dark .theme-button {
+  background: linear-gradient(90deg, #dc2626, #1e3a8a);
+}
+
+.theme-button:hover {
+  transform: scale(1.05);
+}
+
+/* DASHBOARD CARD */
+
+.dashboard {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  padding: 3rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.dashboard-text {
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 2rem;
+}
+
+/* LOGIN BUTTON */
+
+.dashboard-button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.app.light .dashboard-button.login {
+  background: linear-gradient(90deg, #f97316, #06b6d4);
+}
+
+.app.dark .dashboard-button.login {
+  background: linear-gradient(90deg, #dc2626, #1e3a8a);
+}
+
+.dashboard-button.login:hover {
+  transform: scale(1.08);
+}
+
+/* LOGOUT */
+
+.app.light .dashboard-button.logout {
+  background: linear-gradient(90deg, #f97316, #ea580c);
+}
+
+.app.dark .dashboard-button.logout {
+  background: linear-gradient(90deg, #dc2626, #7f1d1d);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+}
